@@ -1,0 +1,31 @@
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Settings / validation
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy
+
+# LangChain core + integrations
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+
+# Vector store
+chromadb
+
+# Reranking
+cohere
+
+# Sparse retrieval (BM25Retriever dependency)
+rank-bm25
+
+# PDF parsing
+pypdf
