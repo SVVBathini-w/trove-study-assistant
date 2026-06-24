@@ -43,6 +43,12 @@ class Settings(BaseSettings):
     # --- Upload limits ---
     max_upload_mb: int = Field(25, alias="MAX_UPLOAD_MB")
 
+    # --- CORS ---
+    cors_origins: list[str] = Field(
+        default=["http://localhost:5173", "http://127.0.0.1:5173"],
+        alias="CORS_ORIGINS"
+    )
+
     @property
     def chroma_dir(self) -> Path:
         return self.data_dir / "chroma"
